@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom, #000428, #004e92);
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Musik */
+.music-player {
+  width: 100%;
+  max-width: 450px;
+  margin: 20px auto;
+  z-index: 5;
+  position: relative;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin: 25px 0;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #66ccff;
+  text-shadow: 0 0 12px #99ddff;
+}
+
+/* Section Kata-Kata Lucu */
+.funny-quotes {
+  width: 90%;
+  max-width: 700px;
+  margin: 20px auto 40px auto;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  text-align: center;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  color: #e8f6ff;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 12px rgba(255,255,255,0.1);
+}
+
+.funny-quotes p {
+  margin: 10px 0;
+}
+
+/* Galeri */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 20px;
+  width: 90%;
+  margin: auto;
+  position: relative;
+  z-index: 3;
+}
+
+.photo-card {
+  overflow: hidden;
+  border-radius: 20px;
+  transform: translateY(40px);
+  opacity: 0;
+  transition: all 1s ease;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.photo-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+/* Animasi fade */
+.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Canvas hearts */
+#particles {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #cceaff;
+  font-size: 0.9rem;
+  margin-top: 30px;
+}
